@@ -26,15 +26,15 @@ const mono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Comet Compute | Dedicated GPU infrastructure for AI",
-    template: "%s | Comet Compute",
+    default: "Comet Cloud | Dedicated GPU infrastructure for AI",
+    template: "%s | Comet Cloud",
   },
   description:
     "Single-tenant NVIDIA clusters, delivered as a managed Kubernetes and Slurm platform or straight bare metal with root. No shared silicon, no metered surprises.",
   openGraph: {
-    siteName: "Comet Compute",
+    siteName: "Comet Cloud",
     type: "website",
-    title: "Comet Compute | Dedicated GPU infrastructure for AI",
+    title: "Comet Cloud | Dedicated GPU infrastructure for AI",
     description:
       "Single-tenant NVIDIA clusters, delivered as a managed Kubernetes and Slurm platform or straight bare metal with root. No shared silicon, no metered surprises.",
   },

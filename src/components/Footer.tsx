@@ -36,11 +36,11 @@ export default function Footer() {
       <div className="mx-auto max-w-[88rem]">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
           <div className="lg:pr-10">
-            <Link href="/" className="flex items-center" aria-label="Comet Compute home">
+            <Link href="/" className="flex items-center" aria-label="Comet Cloud home">
               <Image
-                src="/assets/comet-compute-logo-white.png"
-                alt="Comet Compute"
-                width={147}
+                src="/assets/comet-cloud-logo-white.png"
+                alt="Comet Cloud"
+                width={165}
                 height={36}
                 className="h-8 w-auto"
               />
@@ -72,7 +72,7 @@ export default function Footer() {
 
         <div className="mt-16 flex flex-col items-start justify-between gap-4 border-t border-[color:var(--rule)] pt-8 sm:flex-row sm:items-center">
           <p className="mono text-xs text-fg-faint">
-            © {new Date().getFullYear()} Comet Compute, Inc.
+            © {new Date().getFullYear()} Comet Cloud, Inc.
           </p>
           <div className="flex items-center gap-6">
             <Link href="#" className="text-fg-faint transition-colors hover:text-fg" aria-label="LinkedIn">

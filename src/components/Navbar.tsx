@@ -43,7 +43,7 @@ export default function Navbar() {
         <Link
           href="/"
           className="flex items-center"
-          aria-label="Comet Compute home"
+          aria-label="Comet Cloud home"
           onClick={() => {
             if (window.location.pathname === "/") {
               window.scrollTo({ top: 0, behavior: "smooth" });
@@ -51,9 +51,9 @@ export default function Navbar() {
           }}
         >
           <Image
-            src="/assets/comet-compute-logo-white.png"
-            alt="Comet Compute"
-            width={147}
+            src="/assets/comet-cloud-logo-white.png"
+            alt="Comet Cloud"
+            width={165}
             height={36}
             priority
             className="h-8 w-auto"

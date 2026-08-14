@@ -32,7 +32,7 @@ export default function Comparison() {
           <div className="grid grid-cols-12 border-b border-[color:var(--rule)] bg-ink-raised/40">
             <div className="col-span-4 px-6 py-4 sm:col-span-4" />
             <div className="col-span-4 border-l border-[color:var(--rule)] px-6 py-4">
-              <span className="label text-gold">Comet Compute</span>
+              <span className="label text-gold">Comet Cloud</span>
             </div>
             <div className="col-span-4 border-l border-[color:var(--rule)] px-6 py-4">
               <span className="label">The big clouds</span>

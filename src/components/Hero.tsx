@@ -20,7 +20,7 @@ export default function Hero() {
           {/* Left - editorial copy, 7 cols, deliberately wider than the diagram */}
           <div className="lg:col-span-7">
             <div className="reveal is-visible flex items-center gap-4">
-              <span className="label text-gold">Comet Compute</span>
+              <span className="label text-gold">Comet Cloud</span>
               <span className="h-px w-12 bg-[color:var(--rule-strong)]" />
               <span className="label">Private GPU cloud</span>
             </div>

@@ -46,7 +46,7 @@ export async function submitContact(
     body: JSON.stringify({
       from:
         process.env.CONTACT_FROM_EMAIL ??
-        "Comet Compute <onboarding@resend.dev>",
+        "Comet Cloud <onboarding@resend.dev>",
       to: [to],
       reply_to: email,
       subject: `Cluster proposal request: ${company.replace(/[\r\n]/g, " ")}`,
