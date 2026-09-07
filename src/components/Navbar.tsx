@@ -150,6 +150,12 @@ export default function Navbar() {
 
         <div className="hidden items-center gap-5 md:flex">
           <Link
+            href="/careers"
+            className="text-sm text-fg-dim transition-colors hover:text-fg"
+          >
+            Careers
+          </Link>
+          <Link
             href="/#contact"
             className="text-sm text-fg-dim transition-colors hover:text-fg"
           >
@@ -222,6 +228,13 @@ export default function Navbar() {
                 {item.name}
               </Link>
             ))}
+            <Link
+              href="/careers"
+              className="block py-2 text-sm text-fg-dim transition-colors hover:text-fg"
+              onClick={() => setMobileOpen(false)}
+            >
+              Careers
+            </Link>
             <div className="flex flex-col gap-2 pt-4">
               <Link
                 href="/#contact"

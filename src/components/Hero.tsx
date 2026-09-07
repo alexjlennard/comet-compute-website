@@ -19,10 +19,20 @@ export default function Hero() {
         <div className="grid min-h-screen grid-cols-1 items-center gap-x-10 gap-y-16 pt-32 pb-20 lg:grid-cols-12">
           {/* Left - editorial copy, 7 cols, deliberately wider than the diagram */}
           <div className="lg:col-span-7">
-            <div className="reveal is-visible flex items-center gap-4">
+            <div className="reveal is-visible flex flex-wrap items-center gap-4">
               <span className="label text-gold">Comet Cloud</span>
               <span className="h-px w-12 bg-[color:var(--rule-strong)]" />
               <span className="label">Private GPU cloud</span>
+              <span className="h-px w-12 bg-[color:var(--rule-strong)]" />
+              <Link
+                href="/careers"
+                className="group label flex items-center gap-1.5 transition-colors hover:text-fg"
+              >
+                We&apos;re hiring
+                <span className="mono text-gold transition-transform group-hover:translate-x-1">
+                  →
+                </span>
+              </Link>
             </div>
 
             <h1 className="serif mt-10 text-[3.5rem] leading-[0.9] tracking-[-0.02em] sm:text-[5.5rem] lg:text-[7rem]">
