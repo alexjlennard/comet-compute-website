@@ -15,7 +15,7 @@ const columns = [
     title: "Company",
     links: [
       { name: "About", href: "/#why" },
-      { name: "Careers", href: "#" },
+      { name: "Careers", href: "/careers" },
       { name: "Contact", href: "/#contact" },
       { name: "Blog", href: "#" },
     ],
@@ -78,9 +78,15 @@ export default function Footer() {
             <Link href="#" className="text-fg-faint transition-colors hover:text-fg" aria-label="LinkedIn">
               <span className="mono text-xs uppercase tracking-[0.14em]">LinkedIn</span>
             </Link>
-            <Link href="#" className="text-fg-faint transition-colors hover:text-fg" aria-label="X">
-              <span className="mono text-xs uppercase tracking-[0.14em]">X / Twitter</span>
-            </Link>
+            <a
+              href="https://x.com/CometCloudAI"
+              target="_blank"
+              rel="noopener"
+              className="text-fg-faint transition-colors hover:text-fg"
+              aria-label="Comet Cloud on X (@CometCloudAI)"
+            >
+              <span className="mono text-xs uppercase tracking-[0.14em]">X @CometCloudAI</span>
+            </a>
           </div>
         </div>
       </div>

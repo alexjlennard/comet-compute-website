@@ -46,6 +46,17 @@ export default function CTA() {
                 </li>
               ))}
             </ul>
+            <p className="mono mt-8 text-xs text-fg-faint">
+              X:{" "}
+              <a
+                href="https://x.com/CometCloudAI"
+                target="_blank"
+                rel="noopener"
+                className="text-fg-dim transition-colors hover:text-fg"
+              >
+                @CometCloudAI
+              </a>
+            </p>
           </Reveal>
 
           <Reveal delay={100}>
