@@ -23,7 +23,7 @@ const columns = [
   {
     title: "Legal",
     links: [
-      { name: "Privacy", href: "#" },
+      { name: "Privacy", href: "/privacy" },
       { name: "Terms", href: "#" },
       { name: "Security", href: "#" },
     ],
